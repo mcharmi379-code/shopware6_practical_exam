@@ -1,4 +1,4 @@
-alert("hehehehehehehe");
+
 /**
  * @private
  * @sw-package discovery
