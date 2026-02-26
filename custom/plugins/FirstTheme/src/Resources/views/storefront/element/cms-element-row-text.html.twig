@@ -1,0 +1,16 @@
+{% block cms_element_row_text %}
+{# {{ dump(element) }} #}
+
+    <div class="cms-element-row-text">
+    {# { % for block in element.blocks %} #}
+        {% if element.config.content.value %}
+            <div class="cms-element-row-text__button col-6">
+                <a href="{{ element.config.url.value ?: '#' }}"
+                   class="btn btn-primary">
+                    {{ element.config.content.value | striptags }}
+                </a>
+            </div>
+        {% endif %}
+    {# {% endfor %} #}
+    </div>
+{% endblock %}

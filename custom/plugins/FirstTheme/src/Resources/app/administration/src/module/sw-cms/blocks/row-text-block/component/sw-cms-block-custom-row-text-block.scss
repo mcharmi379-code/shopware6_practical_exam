@@ -1,0 +1,13 @@
+.sw-cms-block-my-image-text-row {
+    &__grid {
+        display: grid;
+      grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    &__item {
+        background: #fff;
+        padding: 10px;
+        border: 1px solid #ddd;
+    }
+}
