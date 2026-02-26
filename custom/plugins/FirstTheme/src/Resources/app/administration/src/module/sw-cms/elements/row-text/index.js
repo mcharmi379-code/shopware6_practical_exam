@@ -1,4 +1,3 @@
-alert('Hello World from hereeeeee');
 /**
  * @private
  * @sw-package discovery
