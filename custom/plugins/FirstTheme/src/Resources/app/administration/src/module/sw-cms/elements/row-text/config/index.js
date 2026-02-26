@@ -58,20 +58,20 @@ export default {
             }
         },
         addItems() {
-            if (!this.block) {
-                console.warn('Block prop is not available');
-                return;
-            }
-            
             const duplicatedElement = JSON.parse(JSON.stringify(this.element));
+            console.log('Duplicating element:', duplicatedElement);
             
             duplicatedElement.id = null;
+            duplicatedElement.versionId = null;
+            console.log('Duplicated element with reset ID:', duplicatedElement);
             
-            if (!this.block.slots) {
-                this.block.slots = [];
+            if (!this.block.slots || !this.block.slots[0]) {
+            console.warn('Block slots structure is invalid');
+            return;
             }
             
-            this.block.slots.push(duplicatedElement);
+            this.block.slots[0].elements.push(duplicatedElement);
+            console.log('Updated block slots:', this.block.slots);
             
             this.$emit('block-duplicate', this.block);
         },
