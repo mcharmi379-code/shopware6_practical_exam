@@ -1,0 +1,16 @@
+{% block cms_element_row_text %}
+<div class="cms-element-row-text">
+    {% if element.config.items.value is not empty %}
+        {% for item in element.config.items.value %}
+            {% if item.content %}
+                <div class="cms-element-row-text__button col-6 mb-2">
+                    <a href="{{ item.url ?: '#' }}"
+                       class="btn btn-primary">
+                        {{ item.content|striptags }}
+                    </a>
+                </div>
+            {% endif %}
+        {% endfor %}
+    {% endif %}
+</div>
+{% endblock %}

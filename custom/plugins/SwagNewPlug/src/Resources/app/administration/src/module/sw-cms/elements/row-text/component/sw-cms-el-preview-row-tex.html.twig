@@ -1,0 +1,7 @@
+{% block sw_cms_el_row_text %}
+<div class="sw-cms-el-row-text">
+    <div v-for="(item, index) in element.config.items.value" :key="index">
+        <a :href="item.url" v-html="item.content"></a>
+    </div>
+</div>
+{% endblock %}

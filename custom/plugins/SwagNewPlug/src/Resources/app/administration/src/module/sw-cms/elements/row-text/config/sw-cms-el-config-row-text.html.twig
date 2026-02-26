@@ -1,0 +1,41 @@
+{% block sw_cms_el_config_row_text %}
+
+<div class="sw-cms-el-config-row-text">
+
+    <div v-for="(item, index) in element.config.items.value"
+         :key="index"
+         class="sw-cms-el-config-row-text__item"
+         style="margin-bottom:20px; padding:15px; border:1px solid #ddd;">
+
+        <sw-text-editor
+            :value="item.content"
+            @update:value="val => updateContent(val, index)"
+            placeholder="Enter text">
+        </sw-text-editor>
+
+        <sw-text-field
+			v-model="item.url"
+			label="URL"
+			placeholder="https://example.com">
+		</sw-text-field>
+
+        <sw-button
+            variant="danger"
+            size="small"
+            style="margin-top:10px;"
+            @click="removeItem(index)">
+            Delete Item
+        </sw-button>
+
+    </div>
+
+    <sw-button
+        variant="primary"
+        size="small"
+        @click="addItem">
+        Add Item
+    </sw-button>
+
+</div>
+
+{% endblock %}
