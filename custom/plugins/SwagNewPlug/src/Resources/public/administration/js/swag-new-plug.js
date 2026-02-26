@@ -1,0 +1,1 @@
+!function(){var s={};s.p="bundles/swagnewplug/",window?.__sw__?.assetPath&&(s.p=window.__sw__.assetPath+"/bundles/swagnewplug/")}();
