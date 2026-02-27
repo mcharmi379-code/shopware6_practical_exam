@@ -7,26 +7,28 @@
          class="sw-cms-el-config-row-text__item"
          style="margin-bottom:20px; padding:15px; border:1px solid #ddd;" @element-update="elementUpdate">
 
-        <sw-text-editor
+        <sw-text-field
             :value="item.content"
+            label="Text"
             @update:value="val => updateContent(val, index)"
-            placeholder="Enter text">
-        </sw-text-editor>
+            placeholder="Enter text" help-text="Please Enter Text Here">
+        </sw-text-field>
 
         <sw-text-field
 			v-model="item.url"
 			label="URL"
             @update:value="val => updateUrl(val, index)"
-			placeholder="https://example.com">
+			placeholder="Enter URL">
 		</sw-text-field>
 
-        <sw-button
-            variant="danger"
-            size="small"
-            style="margin-top:10px;"
-            @click="removeItem(index)">
-            Delete Item
-        </sw-button>
+            <sw-button v-if="index > 0"
+                variant="danger"
+                size="small"
+                style="margin-top:10px;"
+                @click="removeItem(index)">
+                Delete Item
+            </sw-button>
+
 
     </div>
 

@@ -1,11 +1,10 @@
 {% block cms_element_row_text %}
-<div class="cms-element-row-text">
-{# {{dump(element.config.items.value)}} #}
+<div class="col-md-6">
     {% if element.config.items.value is not empty %}
         {% for item in element.config.items.value %}
             {% if item.content %}
                 <div class="cms-element-row-text__button col-6 mb-2">
-                    <a target="_blank" href="{{ item.url|replace({'http://localhost/Practical/public': ''}) ?: '#' }}"
+                    <a target="_blank" href="{{ item.url ?: '#' }}"
                        class="btn btn-primary">
                         {{ item.content|striptags }}
                     </a>

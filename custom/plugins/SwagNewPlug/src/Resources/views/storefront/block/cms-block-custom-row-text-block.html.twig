@@ -1,0 +1,10 @@
+{% block csm_block_custom_row_text %}
+
+<div class="col-md-6">
+    {% set element = block.slots.getSlot('first') %}
+
+    {% sw_include '@Storefront/storefront/element/cms-element-' ~ element.type ~ '.html.twig' with {
+        'element': element
+     } %}
+</div>
+{% endblock %}

@@ -45,7 +45,7 @@ export default {
 
     methods: {
         createdComponent() {
-            console.log('createdComponent', this.element.config.items);
+            // console.log('createdComponent', this.element.config.items);
             this.initElementConfig('row-text');
         },
 
