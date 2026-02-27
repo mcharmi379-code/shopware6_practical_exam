@@ -45,6 +45,7 @@ export default {
 
     methods: {
         createdComponent() {
+            console.log('createdComponent', this.element.config.items);
             this.initElementConfig('row-text');
         },
 
@@ -66,7 +67,6 @@ export default {
             if (content === this.element.config.content.value) {
                 return;
             }
-
             this.element.config.content.value = content;
             this.$emit('element-update', this.element);
         },

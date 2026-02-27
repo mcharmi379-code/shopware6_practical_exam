@@ -5,7 +5,7 @@
     <div v-for="(item, index) in element.config.items.value"
          :key="index"
          class="sw-cms-el-config-row-text__item"
-         style="margin-bottom:20px; padding:15px; border:1px solid #ddd;">
+         style="margin-bottom:20px; padding:15px; border:1px solid #ddd;" @element-update="elementUpdate">
 
         <sw-text-editor
             :value="item.content"
@@ -16,6 +16,7 @@
         <sw-text-field
 			v-model="item.url"
 			label="URL"
+            @update:value="val => updateUrl(val, index)"
 			placeholder="https://example.com">
 		</sw-text-field>
 

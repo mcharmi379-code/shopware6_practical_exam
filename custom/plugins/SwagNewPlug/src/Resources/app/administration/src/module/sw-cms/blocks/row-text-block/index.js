@@ -1,4 +1,3 @@
-
 /**
  * @private
  * @sw-package discovery
@@ -30,6 +29,10 @@ Shopware.Service('cmsService').registerCmsBlock({
   slots: {
     first: {
         type: 'row-text',
+        default: {
+            content: 'Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua.',
+            url: '',
+        }
     },
 }
 });
